@@ -9,4 +9,5 @@ public record ContactInfo(String email, String phone) {
         // TODO: Add validation for valid email (must contain '@')
         if (!email.contains("@")) throw new IllegalArgumentException("Invalid email");
     }
+
 }
